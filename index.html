@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Website</title>
+    <meta name="description" content="Latihan website single page dengan navbar, our headquarter, portfolio, dan form message." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <span>RevoU</span>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#our-profile">Our Profile</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#message-us">Message Us</a>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-card reveal">
+          <div class="welcome">
+            <h1 id="welcome-text">Hi, You — Welcome To RevoU</h1>
+            <p class="subtitle">Indonesia’s Largest Professional Skilling Platform</p>
+            <div class="name-input" role="group" aria-label="Personalize greeting">
+              <input id="nameInput" class="input" type="text" placeholder="Input your name" />
+              <button class="btn" id="setNameBtn">Set Name</button>
+            </div>
+            <span class="badge" title="Contoh elemen dekoratif">
+              <span class="math">TRY LEARNING FOR FREE</span>
+              <span class="math">:)</span>
+            </span>
+          </div>
+          <div class="hero-side">
+            <span class="chip">revou.co</span>
+            <div class="divider"></div>
+            <div class="info-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="12" rx="2" ry="2" stroke="#cfe9ff" stroke-width="1.6" />
+                <path d="M2 20h20" stroke="#cfe9ff" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span>Your Learning Partner</span>
+            </div>
+            <div class="info-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M2 4h8v16H2zM14 4h8v16h-8z" stroke="#cfe9ff" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M10 4v16M14 4v16" stroke="#cfe9ff" stroke-width="1.2" />
+              </svg>
+              <span>Learn Smarter</span>
+            </div>
+            <div class="info-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M4 13l-1 5 5-1 9-9-4-4-9 9z" stroke="#cfe9ff" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M15 6l3 3" stroke="#cfe9ff" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span>Get Hired Faster</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="our-profile">
+      <div class="container">
+        <h2 class="section-title reveal">Our Headquarter</h2>
+        <p class="muted reveal">We proudly operate across three of the most dynamic and influential cities in our network.</p>
+        <div class="hq-grid">
+          <div class="hq-card reveal">
+            <div class="circle" aria-hidden="true">
+              <svg width="54" height="54" viewBox="0 0 24 24" fill="none">
+                <path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6" stroke="#fff" stroke-opacity=".9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="city-name">Jakarta</div>
+          </div>
+          <div class="hq-card reveal">
+            <div class="circle" aria-hidden="true">
+              <svg width="54" height="54" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2v20M5 22h14M7 22V10h10v12" stroke="#fff" stroke-opacity=".9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="city-name">Bandung</div>
+          </div>
+          <div class="hq-card reveal">
+            <div class="circle" aria-hidden="true">
+              <svg width="54" height="54" viewBox="0 0 24 24" fill="none">
+                <path d="M4 22V7l8-3 8 3v15M9 22v-6h6v6" stroke="#fff" stroke-opacity=".9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="city-name">Surabaya</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <h2 class="section-title reveal">Portfolio</h2>
+        <p class="muted reveal">Exchange Values and Insights with 12,500+ Professionals and Experts in Our Alumni Community</p>
+        <div class="portfolio-grid">
+          <div class="pf-card reveal">
+            <span class="pf-tag">Data Analytics</span>
+            <div class="pf-inner">Coming soon</div>
+          </div>
+          <div class="pf-card reveal">
+            <span class="pf-tag" style="background: rgba(0, 229, 255, 0.25); border-color: rgba(0, 229, 255, 0.35)">Digital Marketing</span>
+            <div class="pf-inner">Coming soon</div>
+          </div>
+          <div class="pf-card reveal">
+            <span class="pf-tag" style="background: rgba(255, 138, 0, 0.25); border-color: rgba(255, 138, 0, 0.35)">Software Engineering</span>
+            <div class="pf-inner">Coming soon</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="message-us">
+      <div class="container">
+        <h2 class="section-title reveal">Message Us</h2>
+        <div class="form-wrap">
+          <div class="card reveal">
+            <form id="contactForm" class="form" novalidate>
+              <div class="error" id="formError">Periksa kembali data Anda.</div>
+              <div class="success" id="formSuccess">Pesan berhasil dikirim.</div>
+
+              <label class="label" for="fName">Name</label>
+              <input id="fName" class="field" type="text" placeholder="Full name" required />
+
+              <label class="label" for="fDob">Birth Date</label>
+              <input id="fDob" class="field" type="date" required />
+
+              <label class="label">Gender</label>
+              <div class="gender-options">
+                <label>
+                  <input type="radio" name="fGender" value="Laki-laki" required />
+                  Male
+                </label>
+                <label>
+                  <input type="radio" name="fGender" value="Perempuan" required />
+                  Female
+                </label>
+              </div>
+
+              <label class="label" for="fMsg">Message</label>
+              <textarea id="fMsg" class="textarea" placeholder="Write your message here..." required></textarea>
+
+              <button class="btn submit" type="submit">Submit</button>
+            </form>
+          </div>
+
+          <div class="card reveal" aria-live="polite">
+            <div class="info-line">
+              <span>Current time: <span class="info-strong" id="currentTime">—</span></span>
+            </div>
+            <div class="divider"></div>
+            <div class="info-line"><span class="info-strong">Submit Result:</span></div>
+            <div id="resultBox" class="resultBox muted">Nothing.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>Created By mfchrzlmzakky</footer>
+  </body>
+  <script src="js/script.js"></script>
+</html>
